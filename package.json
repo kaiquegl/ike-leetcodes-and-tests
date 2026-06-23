@@ -5,14 +5,13 @@
     "ultracite": "7.8.3"
   },
   "name": "ike-leetcode",
+  "scripts": {
+    "start": "bun test --watch"
+  },
   "peerDependencies": {
     "typescript": "^5"
   },
   "type": "module",
   "module": "index.ts",
-  "private": true,
-  "scripts": {
-    "check": "ultracite check",
-    "fix": "ultracite fix"
-  }
+  "private": true
 }
