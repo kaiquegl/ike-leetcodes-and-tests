@@ -1,6 +1,6 @@
 # 344. Reverse String
 
-**Difficulty:** Easy  
+**Difficulty:** Easy
 **LeetCode:** [344. Reverse String](https://leetcode.com/problems/reverse-string/)
 
 ## Description
@@ -48,7 +48,7 @@ An alternative one-liner uses `str.split("").reverse().join("")`, which is conci
 From the project root:
 
 ```bash
-bun test src/problems/001-reverse-string/reverse-string.test.js
+bun test src/001-reverse-string/reverse-string.test.js
 ```
 
 Or use watch mode:

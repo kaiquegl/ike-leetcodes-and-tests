@@ -1,4 +1,10 @@
-export function palindromeFn(str: string): boolean {
+export function isPalindromeFn(str: string): boolean {
+  // # Normalize the string
+  // # ^ - Negative
+  // # [a-z0-9] - Letter or a number
+  // # g - Global - Not only the first match
+  // const normalizedStr = str.toLowerCase().replace(/[^a-z0-9]/g, "");
+
   // # The fastest way to check if a string is a palindrome is to use the built-in reverse method
   //return str === str.split("").reverse().join("");
 

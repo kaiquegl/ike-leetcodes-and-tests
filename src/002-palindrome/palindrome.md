@@ -1,6 +1,6 @@
 # 125. Valid Palindrome
 
-**Difficulty:** Easy  
+**Difficulty:** Easy
 **LeetCode:** [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
 ## Description
@@ -58,7 +58,7 @@ Two-pointer approach runs in O(n) time and O(1) extra space if you skip building
 From the project root:
 
 ```bash
-bun test src/problems/002-palindrome/palindrome.test.js
+bun test src/002-palindrome/palindrome.test.js
 ```
 
 Or use watch mode:
